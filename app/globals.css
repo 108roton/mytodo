@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  outline: none;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #999;
+  justify-content: center;
+  align-items: center;
+}
+.todos {
+  width: 50%;
+  background-color: #777;
+  color: black;
+  padding: 0.5rem;
+  overflow: scroll;
+  height: 60vh;
+  border-radius: 0.6rem;
+}
+.todo {
+  display: flex;
+  background-color: #ddd;
+  margin: 0.6rem;
+  padding: 0.5rem;
+  border-radius: 0.6rem;
+  justify-content: space-between;
+  align-items: center;
+}
+.todo:hover {
+  background-color: aliceblue;
+}
+button {
+  color: red;
+  cursor: pointer;
+}
