@@ -4,26 +4,75 @@
   list-style-type: none;
   outline: none;
 }
+body {
+  font-family: "Handlee", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2 {
+  font-family: "Handlee", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: black;
+  font-weight: 400;
+  margin-bottom: 0.2rem;
+}
+
+form {
+  background-color: whitesmoke;
+  width: 50%;
+  color: black;
+  padding: 0.6rem;
+  border-radius: 0.6rem;
+  margin-bottom: 0.6rem;
+}
+
+.form-field {
+  display: flex;
+  margin: 1rem 0;
+}
+.form-field label {
+  flex-basis: 20%;
+}
+.form-field input {
+  flex-basis: 80%;
+  border: none;
+  border-radius: 0.6rem;
+  padding: 0.2rem;
+}
+
+form button {
+  border: none;
+  border-radius: 0.6rem;
+  width: 40%;
+  color: green;
+  background-color: white;
+  margin: 0 auto;
+  display: block;
+  cursor: pointer;
+  padding: 0.2rem;
+}
 .container {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-  background-color: #999;
+  background-color: #f1f1f1;
   justify-content: center;
   align-items: center;
 }
 .todos {
   width: 50%;
-  background-color: #777;
+  background-color: whitesmoke;
   color: black;
   padding: 0.5rem;
-  overflow: scroll;
   height: 60vh;
   border-radius: 0.6rem;
+  overflow: scroll;
 }
 .todo {
   display: flex;
-  background-color: #ddd;
+  background-color: white;
   margin: 0.6rem;
   padding: 0.5rem;
   border-radius: 0.6rem;
@@ -36,4 +85,10 @@
 button {
   color: red;
   cursor: pointer;
+  border: none;
+  background-color: transparent;
+}
+
+body {
+  font-family: sans-serif;
 }

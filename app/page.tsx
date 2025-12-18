@@ -1,7 +1,7 @@
 "use client";
 // import styles from "./page.module.css";
 import Todos from "@/app/components/Todos";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import TodoForm, { TodoT } from "@/app/components/TodoForm";
 
 export default function Home() {
@@ -18,6 +18,11 @@ export default function Home() {
       return [...prevTodos, { id: new Date().getTime().toString(), ...todo }];
     });
   };
+
+  useEffect(() => {
+    // Save the current 'todos' state to localStorage
+    localStorage.setItem("todos", JSON.stringify(todos));
+  }, [todos]); // Dependency array: [todos] -> Runs after every 'todos' state update
 
   return (
     <div className="container">

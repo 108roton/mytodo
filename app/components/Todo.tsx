@@ -12,7 +12,7 @@ const Todo = ({
   return (
     <article className="todo">
       <div>
-        <h3>{todo.title}</h3>
+        <p>{todo.title}</p>
         <p>{todo.desc}</p>
       </div>
       <div>

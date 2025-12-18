@@ -28,24 +28,29 @@ const TodoForm = ({
   };
   return (
     <form onSubmit={handleSubmit}>
-      <div>
+      <div className="form-field">
         <label htmlFor="title">Title : </label>
         <input
           type="text"
           id="title"
           name="title"
           value={todo.title}
+          placeholder="Write Yout Todo "
           onChange={handleChange}
+          required
+          autoFocus
         />
       </div>
-      <div>
-        <label htmlFor="desc">Description : </label>
+      <div className="form-field">
+        <label htmlFor="desc">Desc: </label>
         <input
           type="text"
           id="desc"
           name="desc"
           value={todo.desc}
+          placeholder="Write Your Description "
           onChange={handleChange}
+          required
         />
       </div>
 
